@@ -54,7 +54,7 @@ const links = computed(()=> AppState.socialLinks?.filter(l => !skippedLinks.incl
 
 
   <article class="mb-3">
-    <h1>Courses</h1>
+    <!-- <h1>Courses</h1>
     <div class="d-flex">
       <a href="https://tripplejaz.gumroad.com/l/airbrushcourse" class="btn btn-link">
         <img src="../assets/img/gumroad_brushes.webp" alt="link to gumroad" class="img-fluid">
@@ -62,7 +62,7 @@ const links = computed(()=> AppState.socialLinks?.filter(l => !skippedLinks.incl
       <a href="https://tripplejaz.gumroad.com/l/characterdesign" class="btn btn-link">
         <img src="../assets/img/gumroad_design_character.webp" alt="link to gumroad" class="img-fluid">
       </a>
-    </div>
+    </div> -->
   </article>
   <article>
     <h1>Patreon</h1>

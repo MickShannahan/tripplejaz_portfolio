@@ -88,10 +88,10 @@ const galleryImgs = computed(() => {
         
         <h4 class="f-comic fs-3">SUPPORT THE COMIC!</h4>
         <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
-          <ButtonLink link="https://tripplejaz.gumroad.com/l/magicpunk-comic" class="btn-link">
+          <!-- <ButtonLink link="https://tripplejaz.gumroad.com/l/magicpunk-comic" class="btn-link">
             <img src="../assets/img/favicon.webp" class="icon rounded" alt="Close up of Machi's goggles">
             Download / Buy Comic
-          </ButtonLink>
+          </ButtonLink> -->
           <ButtonLink link="https://www.patreon.com/cw/tripplejaz/" class="btn-link">
             <img src="/src/assets/img/patreon_logo.png" alt="Patreon logo" class="icon bg-light rounded" >
             Patreon
